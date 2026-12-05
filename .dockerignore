@@ -1,7 +1,5 @@
-# keep junk out of the image
 .git
 *.md
-
-# don't ship the crack tool, people could use it to crack my box!
+caesar.py
 crack.py
 wordlist.txt
